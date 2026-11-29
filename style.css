@@ -51,3 +51,35 @@ p { margin: 0 0 12px; }
 a { color: var(--pink); }
 
 nav { margin-top: 20px; text-align: center; font-size: 0.95rem; }
+
+.tr { color: var(--muted); font-size: 0.9rem; }
+
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 24px 0 0; display: grid; gap: 16px; }
+.steps li {
+  counter-increment: step;
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  padding: 16px 18px 18px 64px;
+  position: relative;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 16px; top: 16px;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--pink); color: var(--card);
+  font: 600 1.1rem/34px "Fredoka", "Nunito", system-ui, sans-serif;
+  text-align: center;
+}
+.steps h2 { margin: 2px 0 0; }
+.steps .tr { margin: 0 0 12px; }
+
+.btn {
+  display: inline-block;
+  background: var(--pink); color: var(--card);
+  font-weight: 700; text-decoration: none;
+  padding: 12px 22px; border-radius: 999px;
+  box-shadow: 0 4px 0 rgba(30, 37, 80, 0.2);
+}
+.btn:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(30, 37, 80, 0.2); }
+
+.note { margin-top: 20px; font-size: 0.95rem; }
